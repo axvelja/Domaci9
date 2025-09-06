@@ -1,0 +1,64 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+.naslovna {
+  height: 100vh;
+  background: url('Slike/slika2.jpg') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.pozadina {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  text-align: center;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.pozadina h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.dugme {
+  display: inline-block;
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #00bcd4;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.dugme:hover {
+  background-color: #0097a7;
+}
+.ponuda {
+  height: 100vh;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sadrzaj-ponude {
+  background-color: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+
+.sadrzaj-ponude h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
